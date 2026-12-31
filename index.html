@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#101827">
   <title>Install Aspire: Vibez</title>
   <style>
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
     body {
       margin: 0; min-height: 100vh; display: grid; place-items: center;
       padding: 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -20,6 +20,7 @@
     }
     .icon {
       width: 82px; height: 82px; margin: 0 auto 22px; overflow: hidden;
+      background: #000000;
       border-radius: 22px; box-shadow: 0 10px 28px rgba(79,140,255,.3);
       border: 1px solid rgba(255,255,255,.18);
     }
@@ -33,10 +34,8 @@
       color: white; text-decoration: none; font-weight: 700; font-size: 18px;
       background: linear-gradient(135deg,#3478f6,#6654e8);
       box-shadow: 0 8px 22px rgba(52,120,246,.25);
-      border: 0; cursor: pointer;
     }
     .install:active { transform: scale(.98); }
-    .direct { display: none; }
     .steps {
       margin-top: 26px; padding: 18px; text-align: left; border-radius: 16px;
       background: rgba(15,23,42,.55); color: #dbeafe; font-size: 14px; line-height: 1.8;
@@ -47,31 +46,20 @@
 <body>
   <main class="card">
     <div class="icon">
-      <img src="https://huggingface.co/datasets/yuval852/AspireVibez/resolve/main/AppIcon60x60%403x.png" alt="Aspire: Vibez Logo">
+      <img src="https://huggingface.co/datasets/yuval852/AspireVibez/resolve/main/AppIcon60x60@3x.png" alt="Aspire: Vibez Logo">
     </div>
     <h1>Install Aspire: Vibez</h1>
-    <p class="sub">Tap the button below to start the installation of <strong>Aspire: Vibez</strong>.</p>
+    <p class="sub">Tap the button below to start the installation of Aspire: Vibez</p>
     <a
-      id="installBtn"
       class="install"
       href="itms-services://?action=download-manifest&url=https%3A%2F%2Fghost85217.github.io%2FAspireVibez%2Faspirevibez.plist"
       rel="nofollow"
     >Install Now</a>
-    <a class="direct" href="https://ghost85217.github.io/AspireVibez/aspirevibez.plist" target="_blank" rel="noopener">Test plist file</a>
     <section class="steps">
       <strong>How to install:</strong><br>
       1. Tap <strong>Install Now</strong>.<br>
       2. After you tap "Install Now" and then "Install", exit to the home screen and wait for the app to finish installing.
     </section>
   </main>
-  <script>
-    document.getElementById('installBtn').addEventListener('click', function () {
-      var url = this.getAttribute('href');
-      window.location.href = url;
-      setTimeout(function () {
-        window.location.assign(url);
-      }, 150);
-    });
-  </script>
 </body>
 </html>
