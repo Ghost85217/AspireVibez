@@ -36,10 +36,7 @@
       border: 0; cursor: pointer;
     }
     .install:active { transform: scale(.98); }
-    .direct {
-      display: inline-block; margin-top: 12px; color: #93c5fd;
-      font-size: 13px; text-decoration: underline;
-    }
+    .direct { display: none; }
     .steps {
       margin-top: 26px; padding: 18px; text-align: left; border-radius: 16px;
       background: rgba(15,23,42,.55); color: #dbeafe; font-size: 14px; line-height: 1.8;
@@ -68,7 +65,7 @@
     </section>
   </main>
   <script>
-    document.getElementById('installBtn').addEventListener('click', function (e) {
+    document.getElementById('installBtn').addEventListener('click', function () {
       var url = this.getAttribute('href');
       window.location.href = url;
       setTimeout(function () {
